@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "User Dashboard";
+}
+
+<div class="min-h-screen bg-gray-100 p-8">
+    <h2 class="text-3xl font-bold mb-6 text-blue-700">User Dashboard</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-blue-600">Buyers</h3>
+            <p class="text-2xl">@ViewBag.TotalBuyers</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-green-600">Sellers</h3>
+            <p class="text-2xl">@ViewBag.TotalSellers</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-yellow-600">Products</h3>
+            <p class="text-2xl">@ViewBag.TotalProducts</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-purple-600">Orders</h3>
+            <p class="text-2xl">@ViewBag.TotalOrders</p>
+        </div>
+    </div>
+</div>

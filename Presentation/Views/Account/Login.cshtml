@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="flex items-center justify-center min-h-screen bg-gray-100">
+    <div class="bg-white shadow-md rounded-lg p-6 w-full max-w-sm">
+        <!-- Title -->
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-6">Login</h2>
+
+        <!-- Form -->
+        <form asp-action="Login" method="post" class="space-y-4">
+            <!-- Username -->
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">UserName</label>
+                <input type="text" name="UserName" 
+                       class="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none" 
+                       required />
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                <input type="password" name="password" 
+                       class="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none" 
+                       required />
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" 
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-md transition">
+                Login
+            </button>
+        </form>
+
+        <!-- Error -->
+        @if (ViewBag.Error != null)
+        {
+            <p class="text-red-600 mt-4 text-center font-medium">@ViewBag.Error</p>
+        }
+    </div>
+</div>

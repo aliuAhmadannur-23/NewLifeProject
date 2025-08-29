@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Presentation.Models.ProductViewModel>
+@{
+    ViewData["Title"] = "Products Management";
+}
+
+<div class="min-h-screen bg-gray-100 p-8">
+    <h2 class="text-2xl font-bold mb-6">All Products</h2>
+
+    <table class="min-w-full bg-white border border-gray-200 shadow-md rounded-lg">
+        <thead class="bg-gray-200 text-gray-600">
+            <tr> 
+                <th class="py-2 px-4 border">Name</th>
+                <th class="py-2 px-4 border">Price</th>
+                <th class="py-2 px-4 border">Seller</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var product in Model)
+            {
+                <tr class="text-center hover:bg-gray-50">
+                    <td class="py-2 px-4 border">@product.Name</td>
+                    <td class="py-2 px-4 border">$@product.Price</td>
+                    <td class="py-2 px-4 border">@product.Seller</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
